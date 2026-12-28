@@ -1,0 +1,7 @@
+MOUNTAIN CIRCUIT — iPhone web app
+
+Host the contents of this folder on any HTTPS static website host. The index.html, manifest.webmanifest, sw.js and both icon PNGs must remain together in the same directory. Open the resulting URL in Safari on your iPhone; Share > Add to Home Screen > Open as Web App (if shown) > Add. iOS 18.4 or later supports screen wake lock in installed home screen web apps. Screen wake lock may be denied or released by the system; if so use iPhone Settings > Display & Brightness > Auto-Lock > Never during training, and restore afterwards.
+
+Start a workout, test the audible tones with media volume up, and keep the app visible. Timed holds require a tap to start, beep on completion, and wait for you to tap Done. Rest timers start automatically and advance when finished. Repetition exercises are never timed. Tap Done after the prescribed reps. No rest is inserted between left/right sides of the same exercise. Settings and last completion are stored locally when browser storage is available. The service worker is intended to support offline use after successful installation and initial online load. No accounts or tracking services.
+
+The illustrations are schematic movement guides, not photographs. The app is not a medical device. If the shoulder becomes uncomfortable, stop or modify the movement. Native iPhone audio, wake lock, install and offline operation have not been tested on a physical iPhone.
